@@ -43,7 +43,7 @@ def load_model():
     base_model = AutoModelForCausalLM.from_pretrained(
         BASE_MODEL,
         token=token,
-        torch_dtype=torch.float32,
+        torch_dtype=torch.float16,
         low_cpu_mem_usage=True
     )
 
